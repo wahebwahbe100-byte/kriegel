@@ -15,7 +15,7 @@ let queuedSlide = null;
 function scheduleSlide() {
   window.clearTimeout(timer);
   if (rotationEnabled && visible && !hovering && !document.hidden && !slideChanging) {
-    timer = window.setTimeout(() => selectSlide(currentSlide + 1), 8500);
+    timer = window.setTimeout(() => selectSlide(currentSlide + 1), 4000);
   }
 }
 

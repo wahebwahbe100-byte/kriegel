@@ -1,117 +1,265 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21392a">
+  <title>Kriegel · Garten- &amp; Landschaftsbau</title>
+  <meta name="description" content="Gartenplanung, Pflasterarbeiten, Bepflanzung und Pflege von Kriegel Garten- & Landschaftsbau. Entdecken Sie unsere Arbeiten und besprechen Sie Ihr Gartenprojekt mit uns.">
+  <meta property="og:title" content="Kriegel Garten- &amp; Landschaftsbau">
+  <meta property="og:description" content="Gärten mit Charakter. Wir planen, bauen und pflegen Ihren Garten.">
+  <meta property="og:image" content="https://kriegel-gartenlandschaft.ehamsee.chatgpt.site/assets/hero/planung-desktop.webp">
+  <meta property="og:locale" content="de_DE">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="preload" href="assets/hero/planung-mobil.webp" media="(max-width: 740px)" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/hero/planung-desktop.webp" media="(min-width: 741px)" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/lmroman17-regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=reference-motion-10">
+  <script src="navigation.js?v=reference-motion-10" defer></script>
+  <script src="site.js?v=hero-4s" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7.4 3.5 2.2 4.2a1.4 1.4 0 0 1-.3 1.7L7.8 11a13.3 13.3 0 0 0 5.3 5.3l1.5-1.6a1.5 1.5 0 0 1 1.8-.3l4 2.1a1.4 1.4 0 0 1 .8 1.4c-.2 2-1.5 3.5-3.5 3.5C10.8 21.4 2.7 13.2 2.7 6.4c0-2 1.4-3.4 3.3-3.6a1.4 1.4 0 0 1 1.4.7Z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M4.6 19.5c2-6 7.3-8.2 13.7-12.5M7.1 15.9c-3.4-8.6 6.1-9.2 13.7-12-.7 6.4-1.8 13.4-9.2 14a7 7 0 0 1-3.3-.5"/></symbol>
+    <symbol id="i-seed" viewBox="0 0 24 24"><path d="M11.5 21c1.4-8.5 3.1-12.1 7-16.5M12.1 15.5C11.3 6.2 16.4 5 21 3c-.1 5.5-1.1 10.1-8.9 12.5Zm-.5 3.1c-6-.2-8.4-4.2-9-9.7 5.8.9 9.5 3.8 9 9.7Z"/></symbol>
+    <symbol id="i-stone" viewBox="0 0 24 24"><path d="m2 12 9.9-5.8L22 12l-10.1 5.8L2 12Zm0 4 9.9 5.8L22 16M2 8l9.9-5.8L22 8"/></symbol>
+    <symbol id="i-plan" viewBox="0 0 24 24"><path d="m3 5 5.8-2 6.2 2 6-2v16l-6 2-6.2-2L3 21V5Zm5.8-2v16M15 5v16"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.8" r=".7" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-6.5 6.5M10 20H4v-6m0 6 6.5-6.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header" id="anfang">
+    <div class="frame header-inner">
+      <a class="brand" href="#anfang" aria-label="Kriegel Garten- und Landschaftsbau – Startseite">
+        <img src="assets/mark.png" alt="" width="90" height="40">
+        <span><strong>KRIEGEL</strong><small>GARTEN- &amp; LANDSCHAFTSBAU</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        <a href="#anfang" aria-current="page">Startseite</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#projekte">Projekte</a>
+        <a href="#betrieb">Über uns</a>
+      </nav>
+      <a class="button header-contact" href="kontakt.html"><svg class="icon"><use href="#i-phone"/></svg>Kontakt</a>
+      <button class="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Menü öffnen"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-nav" aria-label="Mobile Navigation" hidden>
+        <a href="#anfang" aria-current="page">Startseite</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#projekte">Projekte</a>
+        <a href="#betrieb">Über uns</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </header>
+  <main id="inhalt">
+    <h1 class="sr-only">Kriegel Garten- und Landschaftsbau</h1>
+    <section class="showcase" aria-label="Garteninspirationen" aria-roledescription="Karussell">
+      <div class="hero-images" id="gartenbilder">
+        <figure class="hero-panel is-active" role="group" aria-roledescription="Folie" aria-label="1 von 3, Gartenplanung">
+          <picture>
+            <source media="(max-width: 740px)" srcset="assets/hero/planung-mobil.webp">
+            <img src="assets/hero/planung-desktop.webp" alt="Gestaltungsidee mit einem Natursteinweg, Staudenbeeten und einer Sitzbank unter einem Baum" width="1942" height="809" fetchpriority="high">
+          </picture>
+          <figcaption class="frame photo-caption">
+            <p class="eyebrow"><span></span>Gartenplanung</p>
+            <h2 class="slide-title">Gärten mit<br><em>Charakter.</em></h2>
+            <p class="photo-description">Ein Platz für den Morgenkaffee, ein Weg durch die Beete. Wir planen einen Garten, der zu Ihrem Alltag passt.</p>
+            <a class="button button-sage photo-action" href="leistungen/gartenplanung.html"><svg class="icon" aria-hidden="true"><use href="#i-plan"/></svg>Gartenplanung entdecken</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-panel" aria-hidden="true" inert role="group" aria-roledescription="Folie" aria-label="2 von 3, Pflaster- und Wegebau">
+          <picture>
+            <source media="(max-width: 740px)" srcset="assets/hero/gartenbau-mobil.webp">
+            <img src="assets/hero/gartenbau-desktop.webp" alt="Gestaltungsidee für eine Terrasse mit breiten Steinstufen und einem Sichtschutz aus Holz" width="1942" height="809" loading="lazy" decoding="async">
+          </picture>
+          <figcaption class="frame photo-caption">
+            <p class="eyebrow"><span></span>Pflaster- und Wegebau</p>
+            <h2 class="slide-title">Wege mit<br><em>Kontur.</em></h2>
+            <p class="photo-description">Von der ersten Stufe bis zum Sitzplatz verbinden wir Stein, Holz und Grün zu einem stimmigen Ganzen.</p>
+            <a class="button button-sage photo-action" href="leistungen/wege-gartenbau.html"><svg class="icon" aria-hidden="true"><use href="#i-stone"/></svg>Wegebau entdecken</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-panel" aria-hidden="true" inert role="group" aria-roledescription="Folie" aria-label="3 von 3, Gartenpflege">
+          <picture>
+            <source media="(max-width: 740px)" srcset="assets/hero/pflege-mobil.webp">
+            <img src="assets/hero/pflege-desktop.webp" alt="Gärtnerhände mit einer Gartenschere zwischen Lavendel und blühenden Stauden" width="1942" height="809" loading="lazy" decoding="async">
+          </picture>
+          <figcaption class="frame photo-caption">
+            <p class="eyebrow"><span></span>Gartenpflege</p>
+            <h2 class="slide-title">Grün, das<br><em>aufblüht.</em></h2>
+            <p class="photo-description">Vom duftenden Staudenbeet bis zum gepflegten Rasen bekommt jede Pflanze den passenden Platz und die richtige Pflege.</p>
+            <a class="button button-sage photo-action" href="leistungen/pflanzung-pflege.html"><svg class="icon" aria-hidden="true"><use href="#i-seed"/></svg>Gartenpflege entdecken</a>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="gallery-toolbar" hidden>
+        <div class="frame toolbar-inner">
+          <div class="gallery-topics" role="group" aria-label="Gartenmotiv auswählen">
+            <button type="button" data-index="0" aria-controls="gartenbilder" aria-pressed="true">Gartenplanung</button>
+            <button type="button" data-index="1" aria-controls="gartenbilder" aria-pressed="false">Pflaster- und Wegebau</button>
+            <button type="button" data-index="2" aria-controls="gartenbilder" aria-pressed="false">Gartenpflege</button>
+          </div>
+          <div class="gallery-actions">
+            <a class="gallery-projects" href="#projekte">Projekte ansehen</a>
+            <div class="gallery-buttons" role="group" aria-label="Bildwechsel steuern">
+              <button type="button" class="round" data-slide="-1" aria-controls="gartenbilder" aria-label="Vorheriges Bild"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></button>
+              <button type="button" class="round" id="rotation" aria-controls="gartenbilder" aria-label="Diashow pausieren"><span class="play-icon" aria-hidden="true"></span></button>
+              <button type="button" class="round" data-slide="1" aria-controls="gartenbilder" aria-label="Nächstes Bild"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+            </div>
+          </div>
+          <span class="sr-only" id="slide-status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+    <section class="services section" id="leistungen">
+      <div class="frame">
+        <div class="section-head">
+          <div><p class="eyebrow"><span></span>Unsere Leistungen</p><h2>Alles für Ihren Garten.</h2></div>
+          <p>Vom ersten Entwurf bis zur regelmäßigen Pflege – wir verbinden Ihre Wünsche mit durchdachtem Handwerk.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service service-group">
+            <a class="service-card" href="leistungen/gartenplanung.html"><div class="service-picture"><img src="assets/hero/planung-desktop.webp" alt="Geschwungener Natursteinweg durch ein dicht bepflanztes Gartenbeet" width="1942" height="809" loading="lazy"></div>
+            <div class="service-name"><svg class="icon" aria-hidden="true"><use href="#i-plan"/></svg><h3>Gartenplanung und Gartengestaltung</h3></div><p>Gartenräume, Wege und Beete nach Ihren Vorstellungen.</p><span class="card-action">Leistung ansehen</span></a>
+          </article>
+          <article class="service service-group">
+            <a class="service-card" href="leistungen/wege-gartenbau.html"><div class="service-picture"><img src="assets/hero/gartenbau-desktop.webp" alt="Helle Steinstufen und eine gepflasterte Terrasse vor einem Sichtschutz aus Holz" width="1942" height="809" loading="lazy"></div>
+            <div class="service-name"><svg class="icon" aria-hidden="true"><use href="#i-stone"/></svg><h3>Pflaster- und Wegebau</h3></div><p>Pflasterwege, Terrassen und Einfahrten mit klaren Konturen.</p><span class="card-action">Leistung ansehen</span></a>
 
-<html lang="de"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#082c61" name="theme-color"/><title>Umzüge &amp; Entrümpelung | GUDDIS</title><meta content="GUDDIS unterstützt Sie bei kleinen und mittleren Umzügen, Möbeltransporten und Entrümpelungen. Unverbindlich anfragen." name="description"/><meta content="noindex, nofollow" name="robots"/><link href="assets/favicon.png" rel="icon"/><link href="styles.css?v=20261211-3" rel="stylesheet"/><link href="hero-slider.css" rel="stylesheet"/><link href="guddis-about.css" rel="stylesheet"/><link href="guddis-footer.css" rel="stylesheet"/><link href="guddis-footer-premium.css" rel="stylesheet"/><link href="guddis-shared-navigation.css" rel="stylesheet"/><link href="guddis.css?v=20261211-wa1" rel="stylesheet"/><script defer="" src="guddis.js"></script><script defer="" src="hero-slider.js"></script><link href="guddis-icon-services.css?v=4" rel="stylesheet"/>
+          </article>
+          <article class="service service-group">
+            <a class="service-card" href="leistungen/pflanzung-pflege.html"><div class="service-picture"><img src="assets/hero/pflege-desktop.webp" alt="Gärtnerhände zwischen blühendem Lavendel und Stauden bei der Gartenpflege" width="1942" height="809" loading="lazy"></div>
+            <div class="service-name"><svg class="icon" aria-hidden="true"><use href="#i-seed"/></svg><h3>Bepflanzung und Gartenpflege</h3></div><p>Rasen, Stauden und Pflege passend zu Ihrem Standort.</p><span class="card-action">Leistung ansehen</span></a>
 
-<link rel="stylesheet" href="guddis-smooth.css?v=1">
-<link rel="stylesheet" href="guddis-reviews.css?v=1">
-
-<!-- Compact heading: homepage services only -->
-<style>
-#leistungen > .section-intro > h2 {
-  font-size: clamp(32px, 3.3vw, 46px);
-  line-height: 1.12;
-  letter-spacing: -0.035em;
-}
-@media (max-width: 760px) {
-  #leistungen > .section-intro > h2 {
-    font-size: clamp(23px, 6.6vw, 32px);
-    line-height: 1.15;
-    letter-spacing: -0.025em;
-  }
-}
-</style>
-<link rel="stylesheet" href="guddis-brand-bars.css?v=20261211-3">
-</head><body class="page-home"><a class="skip-link" href="#main">Zum Inhalt springen</a><svg aria-hidden="true" class="icon-defs" xmlns="http://www.w3.org/2000/svg"><defs>
-<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"></path></symbol>
-<symbol id="i-check" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></symbol>
-<symbol id="i-plus" viewbox="0 0 24 24"><path d="M5 12h14M12 5v14"></path></symbol>
-<symbol id="i-people" viewbox="0 0 32 32"><circle cx="16" cy="9" r="4"></circle><path d="M8 27v-5a8 8 0 0 1 16 0v5ZM6 8a3 3 0 0 0 0 6M26 8a3 3 0 0 1 0 6M6 18c-3 1-4 4-4 7h3M26 18c3 1 4 4 4 7h-3"></path></symbol>
-<symbol id="i-chat" viewbox="0 0 32 32"><path d="M27 14a11 10 0 0 1-11 10h-4l-7 4 2-8a10 10 0 0 1-2-6A11 10 0 0 1 16 4a11 10 0 0 1 11 10Z"></path><path d="M11 13h10M11 17h6"></path></symbol>
-<symbol id="i-layers" viewbox="0 0 32 32"><path d="m3 11 13-7 13 7-13 7ZM3 17l13 7 13-7M3 23l13 7 13-7"></path></symbol>
-<symbol id="i-spark" viewbox="0 0 32 32"><path d="m16 3 3 10 10 3-10 3-3 10-3-10-10-3 10-3ZM26 3v6M23 6h6"></path></symbol>
-<symbol id="i-download" viewbox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"></path></symbol>
-</defs></svg><header class="site-header guddis-unified-nav guddis-index-home"><div class="header-inner"><a aria-label="GUDDIS – Umzug &amp; Entrümpelung – Startseite" class="brand guddis-brand-horizontal" href="index.html"><img alt="" class="brand-mark" height="261" src="assets/mark.png" width="487" decoding="async"/><span class="brand-wordmark"><strong>GUDDIS</strong><span>UMZUG &amp; ENTRÜMPELUNG</span></span></a><nav aria-label="Hauptnavigation" class="desktop-nav"><a aria-current="page" class="active" href="index.html">Startseite</a><a href="umzug.html">Umzüge</a><a href="entruempelung.html">Entrümpelung</a><a href="kontakt.html">Kontakt</a></nav><a class="button button-navy header-cta" href="kontakt.html">Angebot anfragen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a><button aria-controls="mobile-nav" aria-expanded="false" aria-label="Menü öffnen" class="menu-toggle" type="button"><span></span><span></span></button></div><nav aria-label="Mobile Navigation" class="mobile-nav" hidden="" id="mobile-nav"><a aria-current="page" class="active" href="index.html">Startseite</a><a href="umzug.html">Umzüge</a><a href="entruempelung.html">Entrümpelung</a><a href="kontakt.html">Kontakt</a></nav></header><main id="main"><section aria-label="Unsere Leistungen" class="hero hero-slider" data-hero-slider="" id="start"><div class="hero-slides"><article aria-label="1 von 2: Umzüge" aria-roledescription="Folie" class="hero-slide is-active" data-hero-slide="" id="hero-slide-1" role="group"><div class="hero-slide-media"><img alt="Umzüge – Symbolbild" class="hero-scene" fetchpriority="high" src="assets/hero-umzug-elegant.webp"/></div><div aria-hidden="true" class="hero-diagonal"></div><div class="hero-slide-content section-shell"><p class="eyebrow hero-slide-eyebrow"><span></span> GUDDIS UMZUG &amp; ENTRÜMPELUNG</p><h1 class="hero-slide-title"><span>Ihr Umzug.</span><em>Gut organisiert.</em></h1><p class="hero-slide-description">Ich bringe Ihre Möbel und Kartons sicher ans Ziel.</p><div class="hero-service-tags"><a class="hero-tag hero-tag-accent" href="umzug.html#details">Kleine &amp; mittlere Umzüge</a><a class="hero-tag" href="umzug.html#details">Tragehilfe</a><a class="hero-tag" href="umzug.html#details">De- &amp; Montage</a></div><div class="hero-slide-actions"><a class="button button-gold hero-primary" href="kontakt.html?leistung=umzug">Angebot anfragen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a><a class="hero-secondary" href="umzug.html#details">Leistungen ansehen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div><div class="hero-assurances"><span><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg> Faire Preise</span><span><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg> Kurzfristige Termine möglich</span></div></div></article><article aria-hidden="true" aria-label="2 von 2: Entrümpelung &amp; Haushaltsauflösung" aria-roledescription="Folie" class="hero-slide" data-hero-slide="" id="hero-slide-3" inert="" role="group"><div class="hero-slide-media"><img alt="Entrümpelung &amp; Haushaltsauflösung – Symbolbild" class="hero-scene" loading="lazy" src="assets/clearance.webp"/></div><div aria-hidden="true" class="hero-diagonal"></div><div class="hero-slide-content section-shell"><p class="eyebrow hero-slide-eyebrow"><span></span> GUDDIS UMZUG &amp; ENTRÜMPELUNG</p><h2 class="hero-slide-title"><span>Mehr Platz.</span><em>Einfach frei.</em></h2><p class="hero-slide-description">Ich räume Keller, Garagen und ganze Wohnungen.</p><div class="hero-service-tags"><a class="hero-tag hero-tag-accent" href="entruempelung.html#details">Keller &amp; Dachboden</a><a class="hero-tag" href="entruempelung.html#details">Garage &amp; Wohnung</a><a class="hero-tag" href="entruempelung.html#details">Besenreine Übergabe</a></div><div class="hero-slide-actions"><a class="button button-gold hero-primary" href="kontakt.html?leistung=entruempelung">Angebot anfragen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a><a class="hero-secondary" href="entruempelung.html#details">Leistungen ansehen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div><div class="hero-assurances"><span><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg> Faire Preise</span><span><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg> Kurzfristige Termine möglich</span></div></div></article></div><div aria-label="Steuerung der Hero-Bilder" class="hero-controls section-shell">
-<div aria-label="Leistungsbereich auswählen" class="hero-pagination" role="group"><button aria-controls="hero-slide-1" aria-label="Umzüge anzeigen" aria-pressed="true" class="hero-page is-current" data-slide-to="0" type="button"><span class="hero-page-track"><i></i></span></button><button aria-controls="hero-slide-3" aria-label="Entrümpelung &amp; Haushaltsauflösung anzeigen" aria-pressed="false" class="hero-page" data-slide-to="1" type="button"><span class="hero-page-track"><i></i></span></button></div>
-<div class="hero-navigation"><span aria-hidden="true" class="hero-counter"><b data-slide-number="">01</b><span> / 02</span></span><button aria-label="Automatischen Bildwechsel pausieren" aria-pressed="false" class="hero-nav-button hero-play-toggle" data-hero-play="" type="button"><span aria-hidden="true" class="hero-pause-icon"></span><span aria-hidden="true" class="hero-play-icon"></span></button><button aria-label="Vorheriges Hero-Bild" class="hero-nav-button" data-hero-prev="" type="button"><svg aria-hidden="true" class="icon hero-back-arrow"><use href="#i-arrow"></use></svg></button><button aria-label="Nächstes Hero-Bild" class="hero-nav-button" data-hero-next="" type="button"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button></div>
-</div><p aria-live="polite" class="hero-screen-reader" data-hero-status=""></p></section><section class="services section-shell" id="leistungen"><div class="section-intro"><h2>Meine Leistungen</h2></div><div class="service-category"><div class="service-grid"><article class="service-card"><a class="service-open" href="umzug.html"><span class="service-photo"><img alt="Umzüge – Symbolbild" height="1024" loading="lazy" src="assets/moving.webp" width="1536"/><span class="photo-action"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span></span><span class="service-title">Umzüge <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span><span class="service-description">Kleine und mittlere Umzüge für Privatkunden und Firmen.</span></a></article><article class="service-card"><a class="service-open" href="transport/kleintransporte.html"><span class="service-photo"><img alt="Kleintransporte – Symbolbild" height="1024" loading="lazy" src="assets/furniture.webp" width="1536"/><span class="photo-action"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span></span><span class="service-title">Kleintransporte <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span><span class="service-description">Ich transportiere auch einzelne Möbel und Geräte.</span></a></article><article class="service-card"><a class="service-open" href="entruempelung.html"><span class="service-photo"><img alt="Entrümpelung &amp; Haushaltsauflösung – Symbolbild" height="1024" loading="lazy" src="assets/clearance.webp" width="1536"/><span class="photo-action"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span></span><span class="service-title">Entrümpelung &amp; Haushaltsauflösung <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span><span class="service-description">Sie entscheiden, was bleibt. Ich räume den Rest.</span></a></article><article class="service-card"><a class="service-open" href="transport/moebelabholung.html"><span class="service-photo"><img alt="Abhol- &amp; Lieferservice – Symbolbild" height="1024" loading="lazy" src="assets/courier.webp" width="1536"/><span class="photo-action"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span></span><span class="service-title">Abhol- &amp; Lieferservice <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span><span class="service-description">Ich liefere Einkäufe von IKEA, aus dem Baumarkt oder von Kleinanzeigen.</span></a></article><article class="service-card"><a class="service-open" href="transport/moebeltransport.html"><span class="service-photo"><img alt="Sicherer Transport – Symbolbild" height="1024" loading="lazy" src="assets/packing.webp" width="1536"/><span class="photo-action"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span></span><span class="service-title">Sicherer Transport <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span><span class="service-description">Ich gehe mit Ihren Möbeln und Kartons vorsichtig um.</span></a></article><article class="service-card"><a class="service-open" href="transport/moebelmontage.html"><span class="service-photo"><img alt="Tragehilfe &amp; Möbelmontage – Symbolbild" height="1024" loading="lazy" src="assets/assembly.webp" width="1536"/><span class="photo-action"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span></span><span class="service-title">Tragehilfe &amp; Möbelmontage <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span><span class="service-description">Ich trage Ihre Möbel und baue sie auf oder ab.</span></a></article></div><a class="text-link service-request-link" href="kontakt.html">Unverbindlich anfragen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div></section><section aria-labelledby="guddis-icon-title" class="guddis-icon-services" id="leistungen-kompakt">
-<div class="section-shell guddis-icon-inner" id="service-vorteile">
-<div class="guddis-icon-intro">
-<p class="guddis-icon-kicker">LEISTUNGEN</p>
-<h2 id="guddis-icon-title">Alles aus einer Hand –<br/> unkompliziert und effizient.</h2>
-<p>Sie wählen, wobei ich helfen soll.</p>
-</div>
-<div class="guddis-icon-grid">
-<article class="guddis-icon-card"><a class="guddis-icon-link" href="entruempelung.html"><picture class="guddis-icon-badge"><source media="(prefers-reduced-motion: reduce)" srcset="assets/service-icons/entruempelung-original.png"/><img alt="" decoding="async" height="640" loading="lazy" src="https://www.myhome-24.de/gifs/entruempelung.gif" onerror="this.onerror=null;this.src='assets/service-icons/entruempelung-original.png';" referrerpolicy="no-referrer" width="640"/></picture><span aria-hidden="true" class="guddis-icon-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span><h3>Entrümpelung</h3><p>Ich räume Keller, Dachböden und Garagen.</p></a></article>
-<article class="guddis-icon-card"><a class="guddis-icon-link" href="entruempelung.html"><picture class="guddis-icon-badge"><source media="(prefers-reduced-motion: reduce)" srcset="assets/service-icons/haushaltsaufloesung.webp"/><img alt="" decoding="async" height="640" loading="lazy" src="assets/service-icons/haushaltsaufloesung.gif" width="640"/></picture><span aria-hidden="true" class="guddis-icon-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span><h3>Haushaltsauflösung</h3><p>Mit persönlichen Dingen gehe ich diskret um.</p></a></article>
-<article class="guddis-icon-card"><a class="guddis-icon-link" href="kontakt.html"><picture class="guddis-icon-badge"><source media="(prefers-reduced-motion: reduce)" srcset="assets/service-icons/haushaltsnahe-dienste.webp"/><img alt="" decoding="async" height="640" loading="lazy" src="assets/service-icons/haushaltsnahe-dienste.gif" width="640"/></picture><span aria-hidden="true" class="guddis-icon-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span><h3>Haushaltsnahe Dienste</h3><p>Weitere Hilfe im Haushalt nach Absprache.</p></a></article>
-<article class="guddis-icon-card"><a class="guddis-icon-link" href="transport.html"><picture class="guddis-icon-badge"><source media="(prefers-reduced-motion: reduce)" srcset="assets/service-icons/transport-tragen-original.png"/><img alt="" decoding="async" height="640" loading="lazy" src="https://www.myhome-24.de/gifs/transport-tragen.gif" onerror="this.onerror=null;this.src='assets/service-icons/transport-tragen-original.png';" referrerpolicy="no-referrer" width="640"/></picture><span aria-hidden="true" class="guddis-icon-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span><h3>Transport &amp; Tragen</h3><p>Ich trage und transportiere auch Einzelstücke.</p></a></article>
-<article class="guddis-icon-card"><a class="guddis-icon-link" href="entruempelung.html"><picture class="guddis-icon-badge"><source media="(prefers-reduced-motion: reduce)" srcset="assets/service-icons/saubere-uebergabe.webp"/><img alt="" decoding="async" height="640" loading="lazy" src="assets/service-icons/saubere-uebergabe.gif" width="640"/></picture><span aria-hidden="true" class="guddis-icon-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span><h3>Saubere Übergabe</h3><p>Ich übergebe die Räume besenrein.</p></a></article>
-<article class="guddis-icon-card"><a class="guddis-icon-link" href="kontakt.html"><picture class="guddis-icon-badge"><source media="(prefers-reduced-motion: reduce)" srcset="assets/service-icons/flexible-termine.webp"/><img alt="" decoding="async" height="640" loading="lazy" src="https://www.myhome-24.de/gifs/flexible-termine.gif" onerror="this.onerror=null;this.src='assets/service-icons/flexible-termine.webp';" referrerpolicy="no-referrer" width="640"/></picture><span aria-hidden="true" class="guddis-icon-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span><h3>Flexible Termine</h3><p>Auch am Wochenende nach Absprache.</p></a></article>
-</div>
-</div>
-</section><section class="process section-shell"><div class="process-heading"><p class="eyebrow">SO EINFACH GEHT’S</p><h2>Ein Kontakt.<br/>Alles organisiert.</h2></div><ol class="process-steps"><li><span class="step-number">01</span><h3>Anfrage</h3><p>Was steht an, wo und wann?</p></li><li><span class="step-number">02</span><h3>Angebot</h3><p>Sie erhalten ein unverbindliches Angebot.</p></li><li><span class="step-number">03</span><h3>Umsetzung</h3><p>Zum vereinbarten Termin packe ich an.</p></li></ol></section>
-<section aria-labelledby="guddis-reviews-title" class="guddis-reviews" id="bewertungen">
-<div class="guddis-reviews-shell section-shell">
-<div class="guddis-reviews-heading">
-<div class="guddis-reviews-heading-copy">
-<p class="guddis-reviews-kicker"><span aria-hidden="true" class="guddis-reviews-kicker-line"></span> BEWERTUNGEN · DESIGNVORSCHAU</p>
-<h2 id="guddis-reviews-title">Gute Arbeit.<br/><em>Gute Worte.</em></h2>
-</div>
-<div class="guddis-reviews-heading-side">
-<div aria-label="Fünf goldene Sterne als Gestaltungsbeispiel" class="guddis-reviews-heading-stars" role="img">★★★★★</div>
-<p>Ihre Erfahrung mit GUDDIS zählt.</p>
-</div>
-</div>
-<div aria-label="Sechs Beispielbewertungen" aria-roledescription="Karussell" class="guddis-reviews-viewport" data-reviews-viewport="" role="region">
-<div class="guddis-reviews-track" data-reviews-track="">
-<article class="guddis-review-card">
-<div class="guddis-review-card-top"><div aria-label="5 von 5 Sternen – Musterbewertung" class="guddis-review-stars" role="img">★★★★★</div></div>
-<p class="guddis-review-category">UMZÜGE</p>
-<blockquote>„Alles war gut abgesprochen und kam heil an.“</blockquote>
-<div class="guddis-review-card-bottom"><span aria-hidden="true" class="guddis-review-avatar">U</span><span><strong>Muster · kein Kundenfeedback</strong><small>Umzüge</small></span><span aria-hidden="true" class="guddis-review-quote">”</span></div>
-</article>
-<article class="guddis-review-card">
-<div class="guddis-review-card-top"><div aria-label="5 von 5 Sternen – Musterbewertung" class="guddis-review-stars" role="img">★★★★★</div></div>
-<p class="guddis-review-category">ENTRÜMPELUNG</p>
-<blockquote>„Der Keller war danach besenrein.“</blockquote>
-<div class="guddis-review-card-bottom"><span aria-hidden="true" class="guddis-review-avatar">E</span><span><strong>Muster · kein Kundenfeedback</strong><small>Entrümpelung</small></span><span aria-hidden="true" class="guddis-review-quote">”</span></div>
-</article>
-<article class="guddis-review-card">
-<div class="guddis-review-card-top"><div aria-label="5 von 5 Sternen – Musterbewertung" class="guddis-review-stars" role="img">★★★★★</div></div>
-<p class="guddis-review-category">MÖBELMONTAGE</p>
-<blockquote>„Die Möbel wurden sorgfältig wieder aufgebaut.“</blockquote>
-<div class="guddis-review-card-bottom"><span aria-hidden="true" class="guddis-review-avatar">M</span><span><strong>Muster · kein Kundenfeedback</strong><small>Möbelmontage</small></span><span aria-hidden="true" class="guddis-review-quote">”</span></div>
-</article>
-<article class="guddis-review-card">
-<div class="guddis-review-card-top"><div aria-label="5 von 5 Sternen – Musterbewertung" class="guddis-review-stars" role="img">★★★★★</div></div>
-<p class="guddis-review-category">KLEINTRANSPORTE</p>
-<blockquote>„Die Lieferung ließ sich leicht abstimmen.“</blockquote>
-<div class="guddis-review-card-bottom"><span aria-hidden="true" class="guddis-review-avatar">K</span><span><strong>Muster · kein Kundenfeedback</strong><small>Kleintransporte</small></span><span aria-hidden="true" class="guddis-review-quote">”</span></div>
-</article>
-<article class="guddis-review-card">
-<div class="guddis-review-card-top"><div aria-label="5 von 5 Sternen – Musterbewertung" class="guddis-review-stars" role="img">★★★★★</div></div>
-<p class="guddis-review-category">HAUSHALTSAUFLÖSUNG</p>
-<blockquote>„Mit unseren Sachen wurde respektvoll umgegangen.“</blockquote>
-<div class="guddis-review-card-bottom"><span aria-hidden="true" class="guddis-review-avatar">H</span><span><strong>Muster · kein Kundenfeedback</strong><small>Haushaltsauflösung</small></span><span aria-hidden="true" class="guddis-review-quote">”</span></div>
-</article>
-<article class="guddis-review-card">
-<div class="guddis-review-card-top"><div aria-label="5 von 5 Sternen – Musterbewertung" class="guddis-review-stars" role="img">★★★★★</div></div>
-<p class="guddis-review-category">TRAGEHILFE</p>
-<blockquote>„Die Tragehilfe hat den Umzug erleichtert.“</blockquote>
-<div class="guddis-review-card-bottom"><span aria-hidden="true" class="guddis-review-avatar">T</span><span><strong>Muster · kein Kundenfeedback</strong><small>Tragehilfe</small></span><span aria-hidden="true" class="guddis-review-quote">”</span></div>
-</article>
-</div>
-</div>
-<div class="guddis-reviews-controls" data-reviews-carousel="">
-<p class="guddis-reviews-controls-hint">Weitere Beispielbewertungen</p>
-<div aria-label="Bewertungen durchblättern" class="guddis-reviews-buttons" role="group">
-<button aria-controls="bewertungen" aria-label="Vorherige Bewertung anzeigen" class="guddis-reviews-arrow" data-reviews-prev="" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><path d="M19 12H5m7 7-7-7 7-7"></path></svg></button>
-<button aria-controls="bewertungen" aria-label="Nächste Bewertung anzeigen" class="guddis-reviews-arrow" data-reviews-next="" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg></button>
-</div>
-</div>
-</div>
-</section>
-<section class="faq-section"><div class="section-shell faq-layout"><div><p class="eyebrow">GUT ZU WISSEN</p><h2>Noch eine<br/>Frage offen?</h2><p>Ich berate Sie gern.</p><a class="text-link" href="kontakt.html">Persönlich anfragen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div><div class="faq-list"><details><summary>Welche Umzüge übernehmen Sie?<span aria-hidden="true" class="faq-plus"></span></summary><p>Kleine und mittlere Umzüge, auf Wunsch mit Tragehilfe und Möbelmontage.</p></details><details><summary>Holen Sie auch einzelne Möbelstücke ab?<span aria-hidden="true" class="faq-plus"></span></summary><p>Ja, auch bei Privatkäufen über Kleinanzeigen.</p></details><details><summary>Sind kurzfristige Termine möglich?<span aria-hidden="true" class="faq-plus"></span></summary><p>Ja, nach Absprache auch am Wochenende.</p></details><details><summary>Welche Angaben brauchen Sie für ein Angebot?<span aria-hidden="true" class="faq-plus"></span></summary><p>Leistung, Umfang, Adressen, Etagen und Wunschtermin.</p></details><details><summary>Wie läuft eine Entrümpelung ab?<span aria-hidden="true" class="faq-plus"></span></summary><p>Sie bestimmen, was weg soll. Ich entsorge es fachgerecht und übergebe die Räume besenrein.</p></details></div></div></section><section class="project-cta"><div class="project-cta-inner"><div class="project-cta-copy"><p class="project-cta-kicker">UMZUG · ENTRÜMPELUNG</p><h2>Sie planen.<br/><em>Ich packe an.</em></h2><p>Eine kurze Nachricht genügt.</p></div><a class="project-cta-button" href="kontakt.html">Angebot anfragen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div></section></main><footer aria-label="Fußbereich" class="guddis-simple-footer guddis-footer-redesign"><div class="guddis-footer-shell"><div class="guddis-footer-topline"><span>GUDDIS UMZUG &amp; ENTRÜMPELUNG</span><span class="guddis-footer-topline-rule"></span><span>PÜNKTLICH. VORSICHTIG. ZUVERLÄSSIG.</span></div><div class="guddis-footer-layout"><div class="guddis-footer-intro"><a aria-label="GUDDIS – Umzug &amp; Entrümpelung – Startseite" class="guddis-footer-brand guddis-brand-horizontal" href="index.html"><img alt="" class="brand-mark" height="261" src="assets/mark-footer.png" width="487" loading="lazy" decoding="async"/><span class="brand-wordmark"><strong>GUDDIS</strong><span>UMZUG &amp; ENTRÜMPELUNG</span></span></a><p>Unkomplizierte und tatkräftige Unterstützung für Umzüge, Möbeltransporte und Entrümpelungen.</p></div><nav aria-label="Unternehmen" class="guddis-footer-column guddis-footer-links"><h2>Unternehmen</h2><a href="index.html">Startseite</a><a href="index.html#leistungen">Alle Leistungen</a><a href="kontakt.html">Kontakt</a><a href="index.html#bewertungen">Bewertungen</a></nav><nav aria-label="Dienstleistungen" class="guddis-footer-column guddis-footer-links"><h2>Meine Leistungen</h2><a href="umzug.html">Umzüge</a><a href="entruempelung.html">Entrümpelung &amp; Haushaltsauflösung</a></nav><div class="guddis-footer-contact"><h2>Ihr Vorhaben</h2><p>Ich freue mich auf Ihre Anfrage. Gerne auch direkt per WhatsApp oder Anruf.</p><a class="guddis-footer-text-link" href="tel:+4917625627787">0176 25627787</a><a class="guddis-footer-cta" href="kontakt.html">Angebot anfragen <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div></div><div class="guddis-footer-bottom"><span>© <span data-current-year="">2026</span> GUDDIS</span><nav aria-label="Rechtliche Informationen" class="guddis-footer-legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav></div></div></footer><a aria-label="WhatsApp öffnen" class="floating-contact" href="https://wa.me/4917625627787" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" focusable="false" viewBox="0 0 32 32" fill="none"><path d="M16 3.2a12.7 12.7 0 0 0-11 19.1L3.4 28.7l6.6-1.6A12.7 12.7 0 1 0 16 3.2Z" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/><path fill="currentColor" d="M11.2 8.7c-.4-.8-.8-.8-1.2-.8h-.9c-.4 0-.9.2-1.3.7-.5.6-1.6 1.6-1.6 3.8 0 2.2 1.6 4.3 1.9 4.6.2.3 3.1 4.9 7.7 6.7 3.8 1.5 4.6 1.2 5.4 1.1.8-.1 2.6-1.1 3-2.2.4-1 .4-1.9.3-2.1-.1-.2-.4-.4-.9-.6l-3.1-1.5c-.5-.2-.8-.3-1.1.2l-1.4 1.7c-.2.3-.5.3-1 .1-1.4-.7-2.6-1.5-3.7-2.6-1-.9-1.7-2-2-2.5-.2-.4 0-.7.2-.9l.7-.8.5-.8c.2-.3.1-.6 0-.8l-1.5-3.3Z" transform="translate(4 4) scale(.75)"/></svg></a>
-<script src="guddis-motion.js?v=1" defer></script>
-<script src="guddis-reviews.js?v=1" defer></script>
-</body></html>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="projects section" id="projekte">
+      <div class="frame">
+        <div class="section-head"><div><p class="eyebrow"><span></span>Aus unserer Arbeit</p><h2>Einblicke ins Grüne.</h2></div><p>Zwei Gärten, zwei Aufgaben. Entdecken Sie, wie Beläge, Bepflanzung und Bestand zusammenfinden.</p></div>
+        <div class="project-grid">
+          <figure class="project"><button type="button" class="project-open" data-project="0" aria-label="Projekt Gartenterrasse öffnen"><img loading="lazy" src="assets/terrasse.webp" alt="Gartenterrasse mit großformatigen Platten neben einer Rasenfläche" width="1620" height="1215"><span class="zoom"><svg class="icon"><use href="#i-expand"/></svg></span></button><figcaption><span class="meta">Terrassenbau</span><h3>Eine Terrasse im Grünen</h3></figcaption></figure>
+          <figure class="project"><button type="button" class="project-open" data-project="1" aria-label="Projekt Hauseingang öffnen"><img loading="lazy" src="assets/vorgarten.webp" alt="Stufen zum Hauseingang mit blühendem Beet entlang des Weges" width="1100" height="1956"><span class="zoom"><svg class="icon"><use href="#i-expand"/></svg></span></button><figcaption><span class="meta">Wegebau und Bepflanzung</span><h3>Ein blühender Empfang</h3></figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="about section" id="betrieb"><div class="frame about-grid">
+      <div class="about-visual"><img class="about-logo" loading="lazy" src="assets/kriegel-logo.webp" width="640" height="427" alt="Kriegel Garten- &amp; Landschaftsbau – Planen, Bauen, Pflegen"></div>
+      <div class="about-copy">
+        <p class="eyebrow"><span></span>Über uns</p>
+        <h2>Für uns ist kein Projekt zu klein.</h2>
+        <p>Ob Sie ein Beet am Hauseingang anlegen oder einen Sitzplatz im Grünen gestalten möchten – wir schauen uns mit Ihnen an, was zu Ihrem Garten passt.</p>
+        <p>Gemeinsam wählen wir Pflanzen und Materialien aus. Wir übernehmen die Pflanz- und Bauarbeiten und kümmern uns auf Wunsch auch um die spätere Pflege.</p>
+        <div class="person"><img loading="lazy" src="assets/portrait.webp" alt="Ansprechpartner von Kriegel Garten- und Landschaftsbau" width="60" height="60"><a href="kontakt.html">Beratung vereinbaren</a></div></div>
+    </div></section>
+    <section class="section process-section" id="ablauf" aria-labelledby="process-title">
+      <div class="frame">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span></span>So einfach geht’s</p>
+            <h2 id="process-title">In drei Schritten<br>zu Ihrem Garten.</h2>
+          </div>
+        </div>
+        <ol class="process-steps" role="list">
+          <li>
+            <div class="step-marker"><span class="step-number" aria-hidden="true">01</span></div>
+            <h3>Beratung</h3>
+            <p>Wir besprechen Ihre Wünsche und die Gegebenheiten Ihres Gartens. So wird aus Ihrer Idee ein konkretes Vorhaben.</p>
+          </li>
+          <li>
+            <div class="step-marker"><span class="step-number" aria-hidden="true">02</span></div>
+            <h3>Planung</h3>
+            <p>Gemeinsam stimmen wir Leistungen, Materialien und den Ablauf ab. Umfang und Termin legen wir persönlich mit Ihnen fest.</p>
+          </li>
+          <li>
+            <div class="step-marker"><span class="step-number" aria-hidden="true">03</span></div>
+            <h3>Umsetzung</h3>
+            <p>Wir setzen die vereinbarten Arbeiten um und gestalten Ihren Garten Schritt für Schritt nach der abgestimmten Planung.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="section home-faq" id="fragen" aria-labelledby="faq-title">
+      <div class="frame faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow"><span></span>Häufige Fragen</p>
+          <h2 id="faq-title">Fragen zu Ihrem Gartenprojekt.</h2>
+          <a class="text-link" href="kontakt.html#anfrage">Persönlich beraten lassen</a>
+        </div>
+        <div class="faq-list">
+          <details name="garden-faq" open>
+            <summary>Übernehmen Sie auch kleine Projekte?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Ja. Auch ein einzelnes Beet, ein neuer Sitzplatz oder die Gestaltung Ihres Vorgartens ist bei uns willkommen. Gemeinsam besprechen wir, was zu Ihrer Fläche und Ihren Wünschen passt.</p>
+          </details>
+          <details name="garden-faq">
+            <summary>Was sollte ich für meine Anfrage vorbereiten?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Nennen Sie uns den Ort Ihres Gartens und beschreiben Sie die gewünschten Arbeiten. Ungefähre Maße und ein Wunschzeitraum helfen bei der ersten Einschätzung. Auch eine erste Idee reicht für ein Gespräch aus.</p>
+          </details>
+          <details name="garden-faq">
+            <summary>Können bestehende Pflanzen erhalten bleiben?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Wir beziehen vorhandene Pflanzen und die bestehenden Gartenbereiche in die Planung ein. Gemeinsam schauen wir, was erhalten bleiben kann und wie sich neue Elemente passend ergänzen lassen.</p>
+          </details>
+          <details name="garden-faq">
+            <summary>Wie werden Umfang und Termin vereinbart?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Nach dem ersten Gespräch klären wir die Gegebenheiten und die gewünschten Leistungen. Den Umfang, den Ablauf und einen passenden Termin stimmen wir vor Beginn der Arbeiten persönlich mit Ihnen ab.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="contact section" id="kontakt"><div class="frame contact-grid">
+      <div><p class="eyebrow"><span></span>Kontakt</p><h2>Erzählen Sie uns<br>von <em>Ihrem Garten.</em></h2></div>
+      <div class="contact-details"><p>Sie haben schon konkrete Pläne oder erst eine Idee? Vereinbaren Sie ein unverbindliches Gespräch.</p>
+        <p><a class="button button-sage" href="kontakt.html#anfrage">Projekt anfragen</a></p>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="frame footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html" aria-label="Kriegel Garten- und Landschaftsbau – Startseite">
+          <img src="assets/mark-original.png" alt="" width="90" height="40">
+          <span><strong>KRIEGEL</strong><small>GARTEN- &amp; LANDSCHAFTSBAU</small></span>
+        </a>
+        <p>Wir planen, gestalten und pflegen Ihren Garten. Von der ersten Idee bis zum letzten Stein.</p>
+      </div>
+      <nav class="footer-column" aria-label="Seitenübersicht">
+        <h2>Entdecken</h2>
+        <a href="index.html">Startseite</a>
+        <a href="index.html#projekte">Unsere Projekte</a>
+        <a href="index.html#betrieb">Über uns</a>
+        <a href="index.html#ablauf">Unser Ablauf</a>
+        <a href="index.html#fragen">Häufige Fragen</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <nav class="footer-column" aria-label="Unsere Leistungen">
+        <h2>Leistungen</h2>
+        <a href="leistungen/gartenplanung.html">Gartenplanung</a>
+        <a href="leistungen/wege-gartenbau.html">Pflaster- und Wegebau</a>
+        <a href="leistungen/pflanzung-pflege.html">Bepflanzung und Pflege</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="frame footer-bottom-inner">
+        <p>© Kriegel Garten- &amp; Landschaftsbau</p>
+        <nav class="footer-legal" aria-label="Rechtliche Informationen">
+          <a href="datenschutz.html">Datenschutz</a>
+          <a href="impressum.html">Impressum</a>
+        </nav>
+        <a class="footer-top" href="#anfang">Nach oben</a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="project-dialog" aria-labelledby="project-title"><div class="dialog-shell">
+    <button class="dialog-close round" type="button" aria-label="Projekt schließen" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="dialog-photo"><img id="project-image" alt=""></div>
+    <div class="dialog-copy"><p class="meta" id="project-category"></p><h2 id="project-title"></h2><p id="project-description"></p>
+      <div class="dialog-controls"><button type="button" class="round" data-project-step="-1" aria-label="Vorheriges Projekt"><svg class="icon"><use href="#i-back"/></svg></button><span id="project-counter"></span><button type="button" class="round" data-project-step="1" aria-label="Nächstes Projekt"><svg class="icon"><use href="#i-next"/></svg></button></div>
+    </div>
+  </div></dialog>
+</body>
+</html>
